@@ -1,0 +1,28 @@
+version: '3.9'
+services:
+  comfyui:
+    build: .
+    # I gave the image a new name to avoid conflicts
+    image: comfyui-rtx5090-py311:latest
+    container_name: comfyui
+    ports:
+      - "8188:8188"
+    volumes:
+      # These folders on your PC are mapped into the container
+      - ./models:/opt/ComfyUI/models
+      - ./custom_nodes:/opt/ComfyUI/custom_nodes
+      - ./output:/opt/ComFyUI/output
+      - ./input:/opt/ComfyUI/input
+      - ./user:/opt/ComfyUI/user
+
+    # This gives the container access to your RTX 5090
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              capabilities: [gpu]
+              count: 1
+    
+    stdin_open: true 
+    tty: true

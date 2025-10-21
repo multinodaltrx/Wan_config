@@ -1,0 +1,748 @@
+## ComfyUI-Manager: installing dependencies done.
+[2025-10-20 07:31:54.961] ** ComfyUI startup time: 2025-10-20 07:31:54.961
+[2025-10-20 07:31:54.963] ** Platform: Linux
+[2025-10-20 07:31:54.964] ** Python version: 3.11.0rc1 (main, Aug 12 2022, 10:02:14) [GCC 11.2.0]
+[2025-10-20 07:31:54.965] ** Python executable: /usr/bin/python3
+[2025-10-20 07:31:54.966] ** ComfyUI Path: /opt/ComfyUI
+[2025-10-20 07:31:54.967] ** ComfyUI Base Folder Path: /opt/ComfyUI
+[2025-10-20 07:31:54.968] ** User directory: /opt/ComfyUI/user
+[2025-10-20 07:31:54.969] ** ComfyUI-Manager config path: /opt/ComfyUI/user/default/ComfyUI-Manager/config.ini
+[2025-10-20 07:31:54.970] ** Log path: /opt/ComfyUI/user/comfyui.log
+
+Prestartup times for custom nodes:
+[2025-10-20 07:31:55.694]    0.0 seconds: /opt/ComfyUI/custom_nodes/comfyui-easy-use
+[2025-10-20 07:31:55.694]    2.1 seconds: /opt/ComfyUI/custom_nodes/ComfyUI-Manager
+[2025-10-20 07:31:55.694] 
+[2025-10-20 07:31:56.385] /usr/local/lib/python3.11/dist-packages/torch/cuda/__init__.py:64: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[2025-10-20 07:31:57.498] Checkpoint files will always be loaded safely.
+[2025-10-20 07:31:57.745] Total VRAM 16384 MB, total RAM 15692 MB
+[2025-10-20 07:31:57.745] pytorch version: 2.10.0.dev20251018+cu128
+[2025-10-20 07:31:57.748] Set vram state to: NORMAL_VRAM
+[2025-10-20 07:31:57.748] Device: cuda:0 NVIDIA GeForce RTX 3080 Laptop GPU : cudaMallocAsync
+[2025-10-20 07:31:57.775] working around nvidia conv3d memory bug.
+[2025-10-20 07:31:59.156] Using pytorch attention
+[2025-10-20 07:32:01.480] Python version: 3.11.0rc1 (main, Aug 12 2022, 10:02:14) [GCC 11.2.0]
+[2025-10-20 07:32:01.481] ComfyUI version: 0.3.65
+[2025-10-20 07:32:01.485] ComfyUI frontend version: 1.28.7
+[2025-10-20 07:32:01.487] [Prompt Server] web root: /usr/local/lib/python3.11/dist-packages/comfyui_frontend_package/static
+[2025-10-20 07:32:03.085] [Crystools [0;32mINFO[0m] Crystools version: 1.27.3
+[2025-10-20 07:32:03.251] [Crystools [0;32mINFO[0m] Platform release: 6.6.87.2-microsoft-standard-WSL2
+[2025-10-20 07:32:03.252] [Crystools [0;32mINFO[0m] JETSON: Not detected.
+[2025-10-20 07:32:03.262] [Crystools [0;32mINFO[0m] CPU: AMD Ryzen 9 5900HX with Radeon Graphics - Arch: x86_64 - OS: Linux 6.6.87.2-microsoft-standard-WSL2
+[2025-10-20 07:32:03.262] [Crystools [0;32mINFO[0m] pynvml (NVIDIA) initialized.
+[2025-10-20 07:32:03.263] [Crystools [0;32mINFO[0m] GPU/s:
+[2025-10-20 07:32:03.263] [Crystools [0;32mINFO[0m] 0) NVIDIA GeForce RTX 3080 Laptop GPU
+[2025-10-20 07:32:03.264] [Crystools [0;32mINFO[0m] NVIDIA Driver: 566.14
+[2025-10-20 07:32:05.779] [34m[ComfyUI-Easy-Use] server: [0mv1.3.4 [92mLoaded[0m
+[2025-10-20 07:32:05.780] [34m[ComfyUI-Easy-Use] web root: [0m/opt/ComfyUI/custom_nodes/comfyui-easy-use/web_version/v2 [92mLoaded[0m
+[2025-10-20 07:32:06.193] ComfyUI-GGUF: Allowing full torch compile
+[2025-10-20 07:32:06.239] Traceback (most recent call last):
+  File "/opt/ComfyUI/nodes.py", line 2131, in load_custom_node
+    module_spec.loader.exec_module(module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/ComfyUI/custom_nodes/ComfyUI-GGUF-FantasyTalking/__init__.py", line 7, in <module>
+    from .nodes import NODE_CLASS_MAPPINGS
+  File "/opt/ComfyUI/custom_nodes/ComfyUI-GGUF-FantasyTalking/nodes.py", line 669
+    Prompt executed in 88.52 seconds"""
+                                       ^
+SyntaxError: (unicode error) 'unicodeescape' codec can't decode bytes in position 149-150: truncated \UXXXXXXXX escape
+
+[2025-10-20 07:32:06.239] Cannot import /opt/ComfyUI/custom_nodes/ComfyUI-GGUF-FantasyTalking module for custom nodes: (unicode error) 'unicodeescape' codec can't decode bytes in position 149-150: truncated \UXXXXXXXX escape (nodes.py, line 669)
+[2025-10-20 07:32:06.544] ### Loading: ComfyUI-Manager (V3.37)
+[2025-10-20 07:32:06.548] [ComfyUI-Manager] network_mode: public
+[2025-10-20 07:32:06.600] ### ComfyUI Version: v0.3.65-25-gb5c59b76 | Released on '2025-10-19'
+[2025-10-20 07:32:07.209] [ComfyUI-Manager] default cache updated: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/alter-list.json
+[2025-10-20 07:32:07.236] [ComfyUI-Manager] default cache updated: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/model-list.json
+[2025-10-20 07:32:07.453] [ComfyUI-Manager] default cache updated: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/github-stats.json
+[2025-10-20 07:32:07.672] [ComfyUI-Manager] default cache updated: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/extension-node-map.json
+[2025-10-20 07:32:07.790] [ComfyUI-Manager] default cache updated: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/custom-node-list.json
+[2025-10-20 07:32:08.632] Warning: Could not load sageattention: No module named 'sageattention'
+[2025-10-20 07:32:08.632] sageattention package is not installed, sageattention will not be available
+[2025-10-20 07:32:09.151] WanVideoWrapper WARNING: FantasyPortrait nodes not available due to error in importing them: No module named 'onnx'
+[2025-10-20 07:32:09.395] [36;20m[/opt/ComfyUI/custom_nodes/comfyui_controlnet_aux] | INFO -> Using ckpts path: /opt/ComfyUI/custom_nodes/comfyui_controlnet_aux/ckpts[0m
+[2025-10-20 07:32:09.399] [36;20m[/opt/ComfyUI/custom_nodes/comfyui_controlnet_aux] | INFO -> Using symlinks: False[0m
+[2025-10-20 07:32:09.403] [36;20m[/opt/ComfyUI/custom_nodes/comfyui_controlnet_aux] | INFO -> Using ort providers: ['CUDAExecutionProvider', 'DirectMLExecutionProvider', 'OpenVINOExecutionProvider', 'ROCMExecutionProvider', 'CPUExecutionProvider', 'CoreMLExecutionProvider'][0m
+[2025-10-20 07:32:10.961] 
+Import times for custom nodes:
+[2025-10-20 07:32:10.961]    0.0 seconds (IMPORT FAILED): /opt/ComfyUI/custom_nodes/ComfyUI-GGUF-FantasyTalking
+[2025-10-20 07:32:10.961]    0.0 seconds: /opt/ComfyUI/custom_nodes/ComfyUI-GGUF
+[2025-10-20 07:32:10.962]    0.1 seconds: /opt/ComfyUI/custom_nodes/comfyui-unload-model
+[2025-10-20 07:32:10.962]    0.2 seconds: /opt/ComfyUI/custom_nodes/ComfyMath
+[2025-10-20 07:32:10.962]    0.2 seconds: /opt/ComfyUI/custom_nodes/comfyui-frame-interpolation
+[2025-10-20 07:32:10.963]    0.2 seconds: /opt/ComfyUI/custom_nodes/ComfyUI-KJNodes
+[2025-10-20 07:32:10.963]    0.3 seconds: /opt/ComfyUI/custom_nodes/ComfyUI-Crystools
+[2025-10-20 07:32:10.963]    0.3 seconds: /opt/ComfyUI/custom_nodes/comfyui-segment-anything-2
+[2025-10-20 07:32:10.964]    0.3 seconds: /opt/ComfyUI/custom_nodes/ComfyUI-Manager
+[2025-10-20 07:32:10.964]    0.5 seconds: /opt/ComfyUI/custom_nodes/gguf
+[2025-10-20 07:32:10.964]    0.5 seconds: /opt/ComfyUI/custom_nodes/comfyui-tensorops
+[2025-10-20 07:32:10.965]    0.6 seconds: /opt/ComfyUI/custom_nodes/ComfyUI-VideoHelperSuite
+[2025-10-20 07:32:10.965]    1.1 seconds: /opt/ComfyUI/custom_nodes/comfyui_controlnet_aux
+[2025-10-20 07:32:10.965]    1.1 seconds: /opt/ComfyUI/custom_nodes/ComfyUI-WanVideoWrapper
+[2025-10-20 07:32:10.966]    2.6 seconds: /opt/ComfyUI/custom_nodes/comfyui-easy-use
+[2025-10-20 07:32:10.966] 
+[2025-10-20 07:32:11.367] Context impl SQLiteImpl.
+[2025-10-20 07:32:11.368] Will assume non-transactional DDL.
+[2025-10-20 07:32:11.372] No target revision found.
+[2025-10-20 07:32:11.457] Starting server
+
+[2025-10-20 07:32:11.457] To see the GUI go to: http://0.0.0.0:8188
+[2025-10-20 07:32:11.458] To see the GUI go to: http://[::]:8188
+[2025-10-20 07:32:12.512] FETCH ComfyRegistry Data: 5/101
+[2025-10-20 07:32:16.538] [DEPRECATION WARNING] Detected import of deprecated legacy API: /scripts/ui/components/buttonGroup.js. This is likely caused by a custom node extension using outdated APIs. Please update your extensions or contact the extension author for an updated version.
+[2025-10-20 07:32:16.545] [DEPRECATION WARNING] Detected import of deprecated legacy API: /scripts/ui.js. This is likely caused by a custom node extension using outdated APIs. Please update your extensions or contact the extension author for an updated version.
+[2025-10-20 07:32:16.548] [DEPRECATION WARNING] Detected import of deprecated legacy API: /extensions/core/groupNode.js. This is likely caused by a custom node extension using outdated APIs. Please update your extensions or contact the extension author for an updated version.
+[2025-10-20 07:32:16.658] [DEPRECATION WARNING] Detected import of deprecated legacy API: /extensions/core/widgetInputs.js. This is likely caused by a custom node extension using outdated APIs. Please update your extensions or contact the extension author for an updated version.
+[2025-10-20 07:32:17.490] [DEPRECATION WARNING] Detected import of deprecated legacy API: /scripts/ui/components/button.js. This is likely caused by a custom node extension using outdated APIs. Please update your extensions or contact the extension author for an updated version.
+[2025-10-20 07:32:17.700] FETCH ComfyRegistry Data: 10/101
+[2025-10-20 07:32:22.839] FETCH ComfyRegistry Data: 15/101
+[2025-10-20 07:32:27.596] FETCH ComfyRegistry Data: 20/101
+[2025-10-20 07:32:32.131] FETCH ComfyRegistry Data: 25/101
+[2025-10-20 07:32:36.683] FETCH ComfyRegistry Data: 30/101
+[2025-10-20 07:32:41.101] FETCH ComfyRegistry Data: 35/101
+[2025-10-20 07:32:46.319] FETCH ComfyRegistry Data: 40/101
+[2025-10-20 07:32:50.818] FETCH ComfyRegistry Data: 45/101
+[2025-10-20 07:32:55.586] FETCH ComfyRegistry Data: 50/101
+[2025-10-20 07:33:00.147] FETCH ComfyRegistry Data: 55/101
+[2025-10-20 07:33:04.598] FETCH ComfyRegistry Data: 60/101
+[2025-10-20 07:33:09.121] FETCH ComfyRegistry Data: 65/101
+[2025-10-20 07:33:13.961] FETCH ComfyRegistry Data: 70/101
+[2025-10-20 07:33:18.536] FETCH ComfyRegistry Data: 75/101
+[2025-10-20 07:33:22.983] FETCH ComfyRegistry Data: 80/101
+[2025-10-20 07:33:27.671] FETCH ComfyRegistry Data: 85/101
+[2025-10-20 07:33:32.251] FETCH ComfyRegistry Data: 90/101
+[2025-10-20 07:33:36.747] FETCH ComfyRegistry Data: 95/101
+[2025-10-20 07:33:41.305] FETCH ComfyRegistry Data: 100/101
+[2025-10-20 07:33:42.667] FETCH ComfyRegistry Data [DONE]
+[2025-10-20 07:33:42.921] [ComfyUI-Manager] default cache updated: https://api.comfy.org/nodes
+[2025-10-20 07:33:43.084] FETCH DATA from: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/custom-node-list.json [DONE]
+[2025-10-20 07:33:43.697] [ComfyUI-Manager] All startup tasks have been completed.
+[2025-10-20 07:37:10.858] [ComfyUI-Manager] The ComfyRegistry cache update is still in progress, so an outdated cache is being used.
+[2025-10-20 07:37:11.097] FETCH DATA from: /opt/ComfyUI/user/default/ComfyUI-Manager/cache/1514988643_custom-node-list.json [DONE]
+[2025-10-20 07:37:11.153] FETCH DATA from: /opt/ComfyUI/user/default/ComfyUI-Manager/cache/746607195_github-stats.json [DONE]
+[2025-10-20 07:37:11.171] FETCH DATA from: /opt/ComfyUI/user/default/ComfyUI-Manager/cache/832903789_extras.json [DONE]
+[2025-10-20 07:37:11.289] FETCH DATA from: /opt/ComfyUI/user/default/ComfyUI-Manager/cache/1742899825_extension-node-map.json [DONE]
+[2025-10-20 07:37:11.423] FETCH DATA from: /opt/ComfyUI/user/default/ComfyUI-Manager/cache/1742899825_extension-node-map.json [DONE]
+[2025-10-20 07:37:20.414] FETCH DATA from: /opt/ComfyUI/custom_nodes/ComfyUI-Manager/custom-node-list.json [DONE]
+[2025-10-20 07:37:20.730] FETCH DATA from: /opt/ComfyUI/user/default/ComfyUI-Manager/cache/1514988643_custom-node-list.json [DONE]
+[2025-10-20 07:37:24.783] 100% 51.3M/51.3M [00:02<00:00, 24.9MB/s]
+[2025-10-20 07:37:34.282] Extracted zip file to /opt/ComfyUI/custom_nodes/comfyui_layerstyle
+[2025-10-20 07:37:34.298] Install: pip packages
+[2025-10-20 07:37:34.475] [ComfyUI-Manager] Using uv as Python module for pip operations.
+[2025-10-20 07:37:34.713] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'numpy<2.0']
+[2025-10-20 07:37:34.791] [!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:37:34.793] [!] Resolved 1 package in 1.78s
+[2025-10-20 07:37:36.604] [!] Downloading numpy (17.4MiB)
+[2025-10-20 07:37:36.680] [!]  Downloading numpy
+[2025-10-20 07:37:38.118] [!] Prepared 1 package in 1.51s
+[2025-10-20 07:37:38.122] [!] Uninstalled 1 package in 92ms
+[2025-10-20 07:37:38.215] [!] Installed 1 package in 86ms
+[2025-10-20 07:37:38.301] [!]  - numpy==2.2.6
+[2025-10-20 07:37:38.303] [!]  + numpy==1.26.4
+[2025-10-20 07:37:38.305] [2025-10-20 07:37:38.310] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'pillow']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:37:38.381] [!] Audited 1 package in 8ms
+[2025-10-20 07:37:38.389] [2025-10-20 07:37:38.392] [ComfyUI-Manager] skip black listed pip installation: 'torch'
+[2025-10-20 07:37:38.393] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'matplotlib']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:37:38.464] [!] Audited 1 package in 14ms
+[2025-10-20 07:37:38.478] [2025-10-20 07:37:38.482] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'Scipy']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:37:38.565] [!] Audited 1 package in 8ms
+[2025-10-20 07:37:38.573] [2025-10-20 07:37:38.576] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'scikit_image']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:37:38.659] [!] Audited 1 package in 16ms
+[2025-10-20 07:37:38.675] [2025-10-20 07:37:38.679] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'scikit_learn']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:37:38.765] [!] Audited 1 package in 10ms
+[2025-10-20 07:37:38.774] [2025-10-20 07:37:38.777] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'opencv-contrib-python']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:37:38.858] [!] Resolved 2 packages in 668ms
+[2025-10-20 07:37:39.534] [!] Downloading numpy (16.0MiB)
+[2025-10-20 07:37:39.610] [!]  Downloading numpy
+[2025-10-20 07:37:40.981] [!] Prepared 1 package in 1.44s
+[2025-10-20 07:37:40.983] [!] Uninstalled 1 package in 31ms
+[2025-10-20 07:37:41.014] [!] Installed 1 package in 90ms
+[2025-10-20 07:37:41.104] [!]  - numpy==1.26.4
+[2025-10-20 07:37:41.112] [!]  + numpy==2.2.6
+[2025-10-20 07:37:41.114] [2025-10-20 07:37:41.115] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'pymatting']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:37:41.184] [!] Resolved 6 packages in 1.14s
+[2025-10-20 07:37:42.333] [!] Downloading numba (3.6MiB)
+[2025-10-20 07:37:42.492] [!] Downloading llvmlite (53.7MiB)
+[2025-10-20 07:37:42.494] [!]  Downloading numba
+[2025-10-20 07:37:43.273] [!]  Downloading llvmlite
+[2025-10-20 07:37:46.341] [!] Prepared 3 packages in 4.00s
+[2025-10-20 07:37:46.343] [!] Installed 3 packages in 63ms
+[2025-10-20 07:37:46.405] [!]  + llvmlite==0.45.1
+[2025-10-20 07:37:46.407] [!]  + numba==0.62.1
+[2025-10-20 07:37:46.409] [!]  + pymatting==1.1.14
+[2025-10-20 07:37:46.411] [2025-10-20 07:37:46.413] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'segment_anything']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:37:46.490] [!] Resolved 1 package in 457ms
+[2025-10-20 07:37:46.955] [!] Prepared 1 package in 109ms
+[2025-10-20 07:37:47.065] [!] Installed 1 package in 8ms
+[2025-10-20 07:37:47.074] [!]  + segment-anything==1.0
+[2025-10-20 07:37:47.077] [2025-10-20 07:37:47.081] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'timm']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:37:47.168] [!] Audited 1 package in 40ms
+[2025-10-20 07:37:47.208] [2025-10-20 07:37:47.211] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'addict']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:37:47.282] [!] Audited 1 package in 7ms
+[2025-10-20 07:37:47.289] [2025-10-20 07:37:47.292] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'yapf']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:37:47.361] [!] Audited 1 package in 9ms
+[2025-10-20 07:37:47.370] [2025-10-20 07:37:47.373] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'colour-science']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:37:47.456] [!] Resolved 6 packages in 580ms
+[2025-10-20 07:37:48.039] [!] Downloading colour-science (2.4MiB)
+[2025-10-20 07:37:48.112] [!]  Downloading colour-science
+[2025-10-20 07:37:48.696] [!] Prepared 1 package in 657ms
+[2025-10-20 07:37:48.698] [!] Installed 1 package in 83ms
+[2025-10-20 07:37:48.780] [!]  + colour-science==0.4.6
+[2025-10-20 07:37:48.782] [2025-10-20 07:37:48.786] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'wget']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:37:48.848] [!] Resolved 1 package in 1.90s
+[2025-10-20 07:37:50.763] [!]    Building wget==3.2
+[2025-10-20 07:37:50.765] [!]       Built wget==3.2
+[2025-10-20 07:37:50.992] [!] Prepared 1 package in 233ms
+[2025-10-20 07:37:50.996] [!] Installed 1 package in 2ms
+[2025-10-20 07:37:50.999] [!]  + wget==3.2
+[2025-10-20 07:37:51.001] [2025-10-20 07:37:51.029] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'mediapipe']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:37:51.109] [!] Audited 1 package in 18ms
+[2025-10-20 07:37:51.128] [2025-10-20 07:37:51.131] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'loguru']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:37:51.201] [!] Resolved 1 package in 461ms
+[2025-10-20 07:37:51.670] [!] Prepared 1 package in 182ms
+[2025-10-20 07:37:51.853] [!] Installed 1 package in 8ms
+[2025-10-20 07:37:51.861] [!]  + loguru==0.7.3
+[2025-10-20 07:37:51.864] [2025-10-20 07:37:51.867] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'typer_config']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:37:51.948] [!] Resolved 9 packages in 950ms
+[2025-10-20 07:37:52.907] [!] Prepared 1 package in 88ms
+[2025-10-20 07:37:52.995] [!] Installed 1 package in 6ms
+[2025-10-20 07:37:53.002] [!]  + typer-config==1.4.2
+[2025-10-20 07:37:53.004] [2025-10-20 07:37:53.007] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'fastapi']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:37:53.087] [!] Resolved 10 packages in 1.24s
+[2025-10-20 07:37:54.337] [!] Prepared 2 packages in 250ms
+[2025-10-20 07:37:54.589] [!] Installed 2 packages in 13ms
+[2025-10-20 07:37:54.603] [!]  + fastapi==0.119.0
+[2025-10-20 07:37:54.605] [!]  + starlette==0.48.0
+[2025-10-20 07:37:54.607] [2025-10-20 07:37:54.617] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'rich']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:37:54.689] [!] Audited 1 package in 6ms
+[2025-10-20 07:37:54.696] [2025-10-20 07:37:54.699] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'google-generativeai']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:37:54.773] [!] Resolved 29 packages in 1.94s
+[2025-10-20 07:37:56.724] [!] Downloading google-api-python-client (13.8MiB)
+[2025-10-20 07:37:56.827] [!] Downloading google-ai-generativelanguage (1.3MiB)
+[2025-10-20 07:37:56.837] [!] Downloading grpcio (6.2MiB)
+[2025-10-20 07:37:56.875] [!]  Downloading google-ai-generativelanguage
+[2025-10-20 07:37:57.508] [!]  Downloading grpcio
+[2025-10-20 07:37:57.829] [!]  Downloading google-api-python-client
+[2025-10-20 07:37:58.206] [!] Prepared 17 packages in 1.48s
+[2025-10-20 07:37:58.207] [!] Uninstalled 1 package in 9ms
+[2025-10-20 07:37:58.216] [!] Installed 17 packages in 91ms
+[2025-10-20 07:37:58.307] [!]  + cachetools==6.2.1
+[2025-10-20 07:37:58.310] [!]  + google-ai-generativelanguage==0.6.15
+[2025-10-20 07:37:58.313] [!]  + google-api-core==2.26.0
+[2025-10-20 07:37:58.315] [!]  + google-api-python-client==2.185.0
+[2025-10-20 07:37:58.317] [!]  + google-auth==2.41.1
+[2025-10-20 07:37:58.319] [!]  + google-auth-httplib2==0.2.0
+[2025-10-20 07:37:58.321] [!]  + google-generativeai==0.8.5
+[2025-10-20 07:37:58.323] [!]  + googleapis-common-protos==1.70.0
+[2025-10-20 07:37:58.325] [!]  + grpcio==1.75.1
+[2025-10-20 07:37:58.328] [!]  + grpcio-status==1.71.2
+[2025-10-20 07:37:58.330] [!]  + httplib2==0.31.0
+[2025-10-20 07:37:58.332] [!]  + proto-plus==1.26.1
+[2025-10-20 07:37:58.334] [!]  - protobuf==4.25.8
+[2025-10-20 07:37:58.336] [!]  + protobuf==5.29.5
+[2025-10-20 07:37:58.339] [!]  + pyasn1==0.6.1
+[2025-10-20 07:37:58.342] [!]  + pyasn1-modules==0.4.2
+[2025-10-20 07:37:58.344] [!]  + rsa==4.9.1
+[2025-10-20 07:37:58.346] [!]  + uritemplate==4.2.0
+[2025-10-20 07:37:58.349] [2025-10-20 07:37:58.351] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'diffusers']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:37:58.430] [!] Audited 1 package in 14ms
+[2025-10-20 07:37:58.443] [2025-10-20 07:37:58.446] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'omegaconf']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:37:58.517] [!] Audited 1 package in 8ms
+[2025-10-20 07:37:58.525] [2025-10-20 07:37:58.528] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'tqdm']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:37:58.596] [!] Audited 1 package in 7ms
+[2025-10-20 07:37:58.604] [2025-10-20 07:37:58.607] [ComfyUI-Manager] skip black listed pip installation: 'kornia'
+[2025-10-20 07:37:58.608] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'ultralytics>=8.2.0']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:37:58.688] [!] Resolved 50 packages in 2.36s
+[2025-10-20 07:38:01.064] [!] Downloading ultralytics (1.0MiB)
+[2025-10-20 07:38:01.139] [!] Downloading polars-runtime-32 (38.4MiB)
+[2025-10-20 07:38:01.165] [!]  Downloading ultralytics
+[2025-10-20 07:38:01.645] [!]  Downloading polars-runtime-32
+[2025-10-20 07:38:03.829] [!] Prepared 4 packages in 2.76s
+[2025-10-20 07:38:03.832] [!] Installed 4 packages in 45ms
+[2025-10-20 07:38:03.876] [!]  + polars==1.34.0
+[2025-10-20 07:38:03.878] [!]  + polars-runtime-32==1.34.0
+[2025-10-20 07:38:03.880] [!]  + ultralytics==8.3.217
+[2025-10-20 07:38:03.882] [!]  + ultralytics-thop==2.0.17
+[2025-10-20 07:38:03.884] [2025-10-20 07:38:03.888] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'blend_modes']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:38:03.963] [!] Resolved 2 packages in 538ms
+[2025-10-20 07:38:04.510] [!] Prepared 1 package in 85ms
+[2025-10-20 07:38:04.595] [!] Installed 1 package in 5ms
+[2025-10-20 07:38:04.601] [!]  + blend-modes==2.2.0
+[2025-10-20 07:38:04.602] [2025-10-20 07:38:04.606] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'blind-watermark']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:38:04.670] [!] Resolved 4 packages in 785ms
+[2025-10-20 07:38:05.463] [!] Downloading pywavelets (4.3MiB)
+[2025-10-20 07:38:05.540] [!]  Downloading pywavelets
+[2025-10-20 07:38:06.115] [!] Prepared 2 packages in 652ms
+[2025-10-20 07:38:06.117] [!] Installed 2 packages in 13ms
+[2025-10-20 07:38:06.129] [!]  + blind-watermark==0.4.4
+[2025-10-20 07:38:06.131] [!]  + pywavelets==1.9.0
+[2025-10-20 07:38:06.133] [2025-10-20 07:38:06.136] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'qrcode']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:38:06.206] [!] Resolved 1 package in 456ms
+[2025-10-20 07:38:06.670] [!] Prepared 1 package in 150ms
+[2025-10-20 07:38:06.820] [!] Installed 1 package in 11ms
+[2025-10-20 07:38:06.832] [!]  + qrcode==8.2
+[2025-10-20 07:38:06.834] [2025-10-20 07:38:06.838] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'pyzbar']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:38:06.926] [!] Resolved 1 package in 538ms
+[2025-10-20 07:38:07.472] [!] Prepared 1 package in 106ms
+[2025-10-20 07:38:07.579] [!] Installed 1 package in 9ms
+[2025-10-20 07:38:07.589] [!]  + pyzbar==0.1.9
+[2025-10-20 07:38:07.591] [2025-10-20 07:38:07.594] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'transparent-background']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:38:07.662] [!] Resolved 63 packages in 1.14s
+[2025-10-20 07:38:08.807] [!] Prepared 6 packages in 257ms
+[2025-10-20 07:38:09.068] [!] Installed 6 packages in 14ms
+[2025-10-20 07:38:09.082] [!]  + beautifulsoup4==4.14.2
+[2025-10-20 07:38:09.085] [!]  + easydict==1.13
+[2025-10-20 07:38:09.088] [!]  + gdown==5.2.0
+[2025-10-20 07:38:09.092] [!]  + pysocks==1.7.1
+[2025-10-20 07:38:09.095] [!]  + soupsieve==2.8
+[2025-10-20 07:38:09.098] [!]  + transparent-background==1.3.4
+[2025-10-20 07:38:09.102] [2025-10-20 07:38:09.109] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'huggingface_hub>=0.23.4']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:38:09.180] [!] Audited 1 package in 9ms
+[2025-10-20 07:38:09.189] [2025-10-20 07:38:09.192] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'accelerate>=0.26.0']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:38:09.253] [!] Audited 1 package in 10ms
+[2025-10-20 07:38:09.264] [2025-10-20 07:38:09.266] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'onnxruntime']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:38:09.331] [!] Audited 1 package in 11ms
+[2025-10-20 07:38:09.341] [2025-10-20 07:38:09.344] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'torchscale']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:38:09.404] [!] Resolved 41 packages in 2.08s
+[2025-10-20 07:38:11.493] [!]    Building fairscale==0.4.0
+[2025-10-20 07:38:11.495] [!]       Built fairscale==0.4.0
+[2025-10-20 07:38:11.861] [!] Prepared 3 packages in 390ms
+[2025-10-20 07:38:11.884] [!] Uninstalled 1 package in 26ms
+[2025-10-20 07:38:11.911] [!] Installed 3 packages in 20ms
+[2025-10-20 07:38:11.931] [!]  + fairscale==0.4.0
+[2025-10-20 07:38:11.933] [!]  - timm==1.0.20
+[2025-10-20 07:38:11.935] [!]  + timm==0.6.13
+[2025-10-20 07:38:11.937] [!]  + torchscale==0.3.0
+[2025-10-20 07:38:11.939] [2025-10-20 07:38:11.969] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'wandb']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:38:12.045] [!] Resolved 20 packages in 929ms
+[2025-10-20 07:38:12.984] [!] Downloading wandb (19.0MiB)
+[2025-10-20 07:38:13.059] [!]  Downloading wandb
+[2025-10-20 07:38:14.665] [!] Prepared 2 packages in 1.67s
+[2025-10-20 07:38:14.667] [!] Installed 2 packages in 96ms
+[2025-10-20 07:38:14.762] [!]  + sentry-sdk==2.42.0
+[2025-10-20 07:38:14.764] [!]  + wandb==0.22.2
+[2025-10-20 07:38:14.766] [2025-10-20 07:38:14.773] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'psd-tools']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:38:14.848] [!] Resolved 12 packages in 1.06s
+[2025-10-20 07:38:15.918] [!] Prepared 2 packages in 505ms
+[2025-10-20 07:38:16.425] [!] Installed 2 packages in 11ms
+[2025-10-20 07:38:16.436] [!]  + aggdraw==1.3.19
+[2025-10-20 07:38:16.439] [!]  + psd-tools==1.10.13
+[2025-10-20 07:38:16.443] [2025-10-20 07:38:16.451] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'hydra-core']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:38:16.520] [!] Resolved 5 packages in 611ms
+[2025-10-20 07:38:17.140] [!] Prepared 1 package in 261ms
+[2025-10-20 07:38:17.402] [!] Installed 1 package in 30ms
+[2025-10-20 07:38:17.433] [!]  + hydra-core==1.3.2
+[2025-10-20 07:38:17.435] [2025-10-20 07:38:17.439] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'protobuf>=3.20.3']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:38:17.508] [!] Audited 1 package in 6ms
+[2025-10-20 07:38:17.515] [2025-10-20 07:38:17.518] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'inference-cli>=0.13.0']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:38:17.584] [!] Resolved 55 packages in 1.58s
+[2025-10-20 07:38:19.181] [!] Downloading pandas (12.2MiB)
+[2025-10-20 07:38:19.271] [!] Downloading pillow (6.3MiB)
+[2025-10-20 07:38:19.405] [!] Downloading pydantic-core (1.9MiB)
+[2025-10-20 07:38:19.410] [!] Downloading opencv-python (59.7MiB)
+[2025-10-20 07:38:19.412] [!] Downloading aiohttp (1.2MiB)
+[2025-10-20 07:38:19.414] [!]    Building pybase64==1.0.2
+[2025-10-20 07:38:19.655] [!]  Downloading aiohttp
+[2025-10-20 07:38:19.897] [!]  Downloading pydantic-core
+[2025-10-20 07:38:19.993] [!]  Downloading pillow
+[2025-10-20 07:38:20.475] [!]  Downloading pandas
+[2025-10-20 07:38:21.243] [!]  Downloading opencv-python
+[2025-10-20 07:38:23.856] [!]       Built pybase64==1.0.2
+[2025-10-20 07:38:24.903] [!] Prepared 22 packages in 5.72s
+[2025-10-20 07:38:24.910] [!] Uninstalled 9 packages in 204ms
+[2025-10-20 07:38:25.123] [!] Installed 22 packages in 135ms
+[2025-10-20 07:38:25.249] [!]  - aiohttp==3.13.1
+[2025-10-20 07:38:25.251] [!]  + aiohttp==3.10.11
+[2025-10-20 07:38:25.253] [!]  + backoff==2.2.1
+[2025-10-20 07:38:25.254] [!]  - click==8.3.0
+[2025-10-20 07:38:25.256] [!]  + click==8.1.8
+[2025-10-20 07:38:25.258] [!]  + dataclasses-json==0.6.7
+[2025-10-20 07:38:25.259] [!]  + defusedxml==0.7.1
+[2025-10-20 07:38:25.264] [!]  + docker==7.1.0
+[2025-10-20 07:38:25.266] [!]  + inference-cli==0.58.2
+[2025-10-20 07:38:25.268] [!]  + marshmallow==3.26.1
+[2025-10-20 07:38:25.270] [!]  + mypy-extensions==1.1.0
+[2025-10-20 07:38:25.273] [!]  - nvidia-ml-py==13.580.82
+[2025-10-20 07:38:25.275] [!]  + nvidia-ml-py==12.575.51
+[2025-10-20 07:38:25.278] [!]  - opencv-python==4.12.0.88
+[2025-10-20 07:38:25.280] [!]  + opencv-python==4.10.0.84
+[2025-10-20 07:38:25.282] [!]  + pandas==2.3.3
+[2025-10-20 07:38:25.285] [!]  - pillow==12.0.0
+[2025-10-20 07:38:25.289] [!]  + pillow==11.3.0
+[2025-10-20 07:38:25.292] [!]  + pybase64==1.0.2
+[2025-10-20 07:38:25.301] [!]  - pydantic==2.12.3
+[2025-10-20 07:38:25.304] [!]  + pydantic==2.11.10
+[2025-10-20 07:38:25.308] [!]  - pydantic-core==2.41.4
+[2025-10-20 07:38:25.311] [!]  + pydantic-core==2.33.2
+[2025-10-20 07:38:25.313] [!]  + pytz==2025.2
+[2025-10-20 07:38:25.314] [!]  - rich==14.2.0
+[2025-10-20 07:38:25.316] [!]  + rich==13.9.4
+[2025-10-20 07:38:25.318] [!]  + supervision==0.26.1
+[2025-10-20 07:38:25.321] [!]  - typer==0.19.2
+[2025-10-20 07:38:25.323] [!]  + typer==0.16.0
+[2025-10-20 07:38:25.325] [!]  + typing-inspect==0.9.0
+[2025-10-20 07:38:25.327] [!]  + tzdata==2025.2
+[2025-10-20 07:38:25.329] [2025-10-20 07:38:25.331] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'inference-gpu>=0.13.0']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:38:25.419] [!] Resolved 170 packages in 2.40s
+[2025-10-20 07:38:27.833] [!] Downloading asyncua (1.1MiB)
+[2025-10-20 07:38:27.927] [!] Downloading pylibsrtp (2.3MiB)
+[2025-10-20 07:38:28.124] [!] Downloading opencv-contrib-python (65.5MiB)
+[2025-10-20 07:38:28.128] [!] Downloading tokenizers (3.0MiB)
+[2025-10-20 07:38:28.129] [!] Downloading inference-gpu (2.4MiB)
+[2025-10-20 07:38:28.134] [!] Downloading twilio (1.7MiB)
+[2025-10-20 07:38:28.136] [!] Downloading rf-clip (1.3MiB)
+[2025-10-20 07:38:28.142] [!] Downloading cython (3.4MiB)
+[2025-10-20 07:38:28.150] [!] Downloading shapely (2.4MiB)
+[2025-10-20 07:38:28.163] [!] Downloading onnxruntime-gpu (267.8MiB)
+[2025-10-20 07:38:28.182] [!]    Building paho-mqtt==1.6.1
+[2025-10-20 07:38:28.423] [!]    Building wait-for2==0.3.2
+[2025-10-20 07:38:28.429] [!]       Built wait-for2==0.3.2
+[2025-10-20 07:38:28.717] [!]       Built paho-mqtt==1.6.1
+[2025-10-20 07:38:28.735] [!]  Downloading asyncua
+[2025-10-20 07:38:31.841] [!]  Downloading rf-clip
+[2025-10-20 07:38:32.143] [!]  Downloading twilio
+[2025-10-20 07:38:32.433] [!]  Downloading pylibsrtp
+[2025-10-20 07:38:32.651] [!]  Downloading inference-gpu
+[2025-10-20 07:38:32.720] [!]  Downloading shapely
+[2025-10-20 07:38:32.743] [!]  Downloading tokenizers
+[2025-10-20 07:38:32.822] [!]  Downloading cython
+[2025-10-20 07:38:32.974] [!]  Downloading opencv-contrib-python
+[2025-10-20 07:38:37.772] [!]  Downloading onnxruntime-gpu
+[2025-10-20 07:39:03.479] [!] Prepared 59 packages in 35.64s
+[2025-10-20 07:39:03.481] [!] Uninstalled 14 packages in 163ms
+[2025-10-20 07:39:03.646] [!] Installed 60 packages in 360ms
+[2025-10-20 07:39:04.004] [!]  + aiohttp-retry==2.8.3
+[2025-10-20 07:39:04.007] [!]  + aioice==0.10.1
+[2025-10-20 07:39:04.009] [!]  + aiortc==1.14.0
+[2025-10-20 07:39:04.011] [!]  + aiosqlite==0.21.0
+[2025-10-20 07:39:04.013] [!]  + anthropic==0.49.0
+[2025-10-20 07:39:04.015] [!]  + apscheduler==3.11.0
+[2025-10-20 07:39:04.017] [!]  + asyncua==1.1.8
+[2025-10-20 07:39:04.019] [!]  - cachetools==6.2.1
+[2025-10-20 07:39:04.021] [!]  + cachetools==5.5.2
+[2025-10-20 07:39:04.024] [!]  + cython==3.0.12
+[2025-10-20 07:39:04.027] [!]  + dill==0.3.8
+[2025-10-20 07:39:04.029] [!]  + distro==1.9.0
+[2025-10-20 07:39:04.032] [!]  + dnspython==2.8.0
+[2025-10-20 07:39:04.035] [!]  - fastapi==0.119.0
+[2025-10-20 07:39:04.039] [!]  + fastapi==0.115.14
+[2025-10-20 07:39:04.042] [!]  - filelock==3.20.0
+[2025-10-20 07:39:04.045] [!]  + filelock==3.17.0
+[2025-10-20 07:39:04.048] [!]  + google-crc32c==1.7.1
+[2025-10-20 07:39:04.051] [!]  + ifaddr==0.2.0
+[2025-10-20 07:39:04.053] [!]  + inference-gpu==0.58.2
+[2025-10-20 07:39:04.056] [!]  + iniconfig==2.3.0
+[2025-10-20 07:39:04.059] [!]  + isodate==0.7.2
+[2025-10-20 07:39:04.062] [!]  + jiter==0.11.1
+[2025-10-20 07:39:04.068] [!]  + onnxruntime-gpu==1.21.1
+[2025-10-20 07:39:04.071] [!]  + onvif-zeep-async==2.0.0
+[2025-10-20 07:39:04.073] [!]  + openai==1.109.1
+[2025-10-20 07:39:04.076] [!]  - opencv-contrib-python==4.12.0.88
+[2025-10-20 07:39:04.078] [!]  + opencv-contrib-python==4.10.0.84
+[2025-10-20 07:39:04.079] [!]  - packaging==25.0
+[2025-10-20 07:39:04.083] [!]  + packaging==24.2
+[2025-10-20 07:39:04.086] [!]  + paho-mqtt==1.6.1
+[2025-10-20 07:39:04.090] [!]  + pluggy==1.6.0
+[2025-10-20 07:39:04.093] [!]  + prometheus-client==0.23.1
+[2025-10-20 07:39:04.096] [!]  + prometheus-fastapi-instrumentator==6.0.0
+[2025-10-20 07:39:04.099] [!]  - pydantic-settings==2.11.0
+[2025-10-20 07:39:04.102] [!]  + pydantic-settings==2.7.1
+[2025-10-20 07:39:04.104] [!]  + pydot==2.0.0
+[2025-10-20 07:39:04.107] [!]  + pyee==13.0.0
+[2025-10-20 07:39:04.109] [!]  + pylibsrtp==1.0.0
+[2025-10-20 07:39:04.112] [!]  + pylogix==1.0.5
+[2025-10-20 07:39:04.115] [!]  + pymodbus==3.8.3
+[2025-10-20 07:39:04.117] [!]  + pyopenssl==25.3.0
+[2025-10-20 07:39:04.119] [!]  + pytest==8.4.2
+[2025-10-20 07:39:04.121] [!]  - python-dotenv==1.1.1
+[2025-10-20 07:39:04.124] [!]  + python-dotenv==1.0.1
+[2025-10-20 07:39:04.126] [!]  - qrcode==8.2
+[2025-10-20 07:39:04.128] [!]  + qrcode==8.0
+[2025-10-20 07:39:04.130] [!]  - redis==6.4.0
+[2025-10-20 07:39:04.133] [!]  + redis==5.0.8
+[2025-10-20 07:39:04.135] [!]  + requests-file==3.0.0
+[2025-10-20 07:39:04.137] [!]  + requests-toolbelt==1.0.0
+[2025-10-20 07:39:04.139] [!]  + rf-clip==1.1
+[2025-10-20 07:39:04.141] [!]  + seaborn==0.13.2
+[2025-10-20 07:39:04.143] [!]  - shapely==2.1.2
+[2025-10-20 07:39:04.146] [!]  + shapely==2.0.7
+[2025-10-20 07:39:04.148] [!]  + simple-pid==2.0.1
+[2025-10-20 07:39:04.150] [!]  + slack-sdk==3.33.5
+[2025-10-20 07:39:04.152] [!]  + sortedcontainers==2.4.0
+[2025-10-20 07:39:04.155] [!]  - starlette==0.48.0
+[2025-10-20 07:39:04.158] [!]  + starlette==0.46.2
+[2025-10-20 07:39:04.160] [!]  + structlog==24.4.0
+[2025-10-20 07:39:04.163] [!]  + tldextract==5.1.3
+[2025-10-20 07:39:04.165] [!]  - tokenizers==0.22.1
+[2025-10-20 07:39:04.168] [!]  + tokenizers==0.21.4
+[2025-10-20 07:39:04.170] [!]  + twilio==9.3.8
+[2025-10-20 07:39:04.172] [!]  - typing-extensions==4.15.0
+[2025-10-20 07:39:04.175] [!]  + typing-extensions==4.12.2
+[2025-10-20 07:39:04.178] [!]  + tzlocal==5.3.1
+[2025-10-20 07:39:04.180] [!]  - ultralytics==8.3.217
+[2025-10-20 07:39:04.182] [!]  + ultralytics==8.3.40
+[2025-10-20 07:39:04.184] [!]  + wait-for2==0.3.2
+[2025-10-20 07:39:04.186] [!]  + wheel==0.45.1
+[2025-10-20 07:39:04.188] [!]  + zeep==4.3.2
+[2025-10-20 07:39:04.191] [!]  + zxing-cpp==2.2.0
+[2025-10-20 07:39:04.194] [2025-10-20 07:39:04.195] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'bitsandbytes>=0.41.1']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:39:04.283] [!] Resolved 28 packages in 1.52s
+[2025-10-20 07:39:05.821] [!] Downloading bitsandbytes (57.3MiB)
+[2025-10-20 07:39:05.896] [!]  Downloading bitsandbytes
+[2025-10-20 07:39:09.629] [!] Prepared 1 package in 3.80s
+[2025-10-20 07:39:09.631] [!] Installed 1 package in 18ms
+[2025-10-20 07:39:09.648] [!]  + bitsandbytes==0.48.1
+[2025-10-20 07:39:09.651] [2025-10-20 07:39:09.658] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'transformers>=4.43.2']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:39:09.743] [!] Resolved 18 packages in 554ms
+[2025-10-20 07:39:10.314] [!] Downloading tokenizers (3.1MiB)
+[2025-10-20 07:39:10.390] [!]  Downloading tokenizers
+[2025-10-20 07:39:10.900] [!] Prepared 1 package in 586ms
+[2025-10-20 07:39:10.902] [!] Uninstalled 1 package in 2ms
+[2025-10-20 07:39:10.905] [!] Installed 1 package in 14ms
+[2025-10-20 07:39:10.919] [!]  - tokenizers==0.21.4
+[2025-10-20 07:39:10.922] [!]  + tokenizers==0.22.1
+[2025-10-20 07:39:10.925] [2025-10-20 07:39:10.931] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'peft>=0.12.0']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:39:11.005] [!] Audited 1 package in 14ms
+[2025-10-20 07:39:11.020] [2025-10-20 07:39:11.023] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'iopath']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:39:11.095] [!] Audited 1 package in 13ms
+[2025-10-20 07:39:11.108] 100% 229k/229k [00:00<00:00, 902kB/s]
+[2025-10-20 07:39:13.604] Extracted zip file to /opt/ComfyUI/custom_nodes/comfyui-rmbg
+[2025-10-20 07:39:13.611] Install: pip packages
+[2025-10-20 07:39:13.615] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'huggingface-hub>=0.19.0']
+[2025-10-20 07:39:13.677] [!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:39:13.679] [!] Audited 1 package in 10ms
+[2025-10-20 07:39:13.688] [2025-10-20 07:39:13.691] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'transparent-background>=1.1.2']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:39:13.749] [!] Resolved 63 packages in 353ms
+[2025-10-20 07:39:14.115] [!] Downloading timm (2.4MiB)
+[2025-10-20 07:39:14.193] [!]  Downloading timm
+[2025-10-20 07:39:14.654] [!] Prepared 1 package in 538ms
+[2025-10-20 07:39:14.656] [!] Uninstalled 1 package in 6ms
+[2025-10-20 07:39:14.662] [!] Installed 1 package in 26ms
+[2025-10-20 07:39:14.687] [!]  - timm==0.6.13
+[2025-10-20 07:39:14.689] [!]  + timm==1.0.20
+[2025-10-20 07:39:14.691] [2025-10-20 07:39:14.705] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'segment-anything>=1.0']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:39:14.773] [!] Audited 1 package in 8ms
+[2025-10-20 07:39:14.782] [2025-10-20 07:39:14.786] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'groundingdino-py>=0.4.0']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:39:14.854] [!] Resolved 58 packages in 1.56s
+[2025-10-20 07:39:16.434] [!]    Building groundingdino-py==0.4.0
+[2025-10-20 07:39:16.436] [!]       Built groundingdino-py==0.4.0
+[2025-10-20 07:39:16.691] [!] Prepared 3 packages in 415ms
+[2025-10-20 07:39:16.851] [!] Uninstalled 1 package in 4ms
+[2025-10-20 07:39:16.860] [!] Installed 3 packages in 8ms
+[2025-10-20 07:39:16.864] [!]  + groundingdino-py==0.4.0
+[2025-10-20 07:39:16.866] [!]  + pycocotools==2.0.10
+[2025-10-20 07:39:16.868] [!]  - supervision==0.26.1
+[2025-10-20 07:39:16.869] [!]  + supervision==0.6.0
+[2025-10-20 07:39:16.871] [2025-10-20 07:39:16.899] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'opencv-python>=4.7.0']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:39:16.961] [!] Audited 1 package in 10ms
+[2025-10-20 07:39:16.971] [2025-10-20 07:39:16.973] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'onnxruntime>=1.15.0']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:39:17.036] [!] Audited 1 package in 8ms
+[2025-10-20 07:39:17.044] [2025-10-20 07:39:17.047] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'onnxruntime-gpu>=1.15.0']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:39:17.116] [!] Audited 1 package in 11ms
+[2025-10-20 07:39:17.127] [2025-10-20 07:39:17.132] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'protobuf>=3.20.2,<6.0.0']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:39:17.211] [!] Audited 1 package in 11ms
+[2025-10-20 07:39:17.221] [2025-10-20 07:39:17.224] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'hydra-core>=1.3.0']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:39:17.290] [!] Audited 1 package in 8ms
+[2025-10-20 07:39:17.299] [2025-10-20 07:39:17.301] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'omegaconf>=2.3.0']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:39:17.365] [!] Audited 1 package in 8ms
+[2025-10-20 07:39:17.373] [2025-10-20 07:39:17.377] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'iopath>=0.1.9']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:39:17.440] [!] Audited 1 package in 9ms
+[2025-10-20 07:39:17.450] [2025-10-20 07:39:17.517] Download: git clone 'https://github.com/M1kep/ComfyLiterals'
+0it [00:00, ?it/s]100% 40.0/40.0 [00:01<00:00, 28.90it/s]100% 40.0/40.0 [00:01<00:00, 28.89it/s]100% 27.0/27.0 [00:01<00:00, 19.40it/s]100% 27.0/27.0 [00:01<00:00, 19.39it/s]100% 40.0/40.0 [00:01<00:00, 27.57it/s]100% 40.0/40.0 [00:01<00:00, 27.56it/s]100% 18.0/18.0 [00:01<00:00, 12.31it/s]100% 18.0/18.0 [00:01<00:00, 12.30it/s]100% 18.0/18.0 [00:01<00:00,  9.01it/s]
+[2025-10-20 07:39:19.520] Installation was successful.
+[2025-10-20 07:39:19.528] Download: git clone 'https://github.com/YaserJaradeh/comfyui-yaser-nodes'
+[2025-10-20 07:39:19.529] 0it [00:00, ?it/s]100% 82.0/82.0 [00:01<00:00, 62.32it/s]100% 82.0/82.0 [00:01<00:00, 62.27it/s]100% 50.0/50.0 [00:01<00:00, 36.25it/s]100% 50.0/50.0 [00:01<00:00, 36.24it/s]100% 82.0/82.0 [00:01<00:00, 56.23it/s]100% 82.0/82.0 [00:01<00:00, 56.19it/s]100% 39.0/39.0 [00:01<00:00, 26.48it/s]100% 39.0/39.0 [00:01<00:00, 26.46it/s]100% 39.0/39.0 [00:02<00:00, 18.02it/s]
+[2025-10-20 07:39:21.698] Install: pip packages
+[2025-10-20 07:39:21.702] [ComfyUI-Manager] skip black listed pip installation: 'torchvision'
+[2025-10-20 07:39:21.703] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'Pillow']
+[2025-10-20 07:39:21.769] [!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:39:21.771] [!] Audited 1 package in 11ms
+[2025-10-20 07:39:21.782] [2025-10-20 07:39:21.785] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'numpy']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:39:21.859] [!] Audited 1 package in 13ms
+[2025-10-20 07:39:21.873] [2025-10-20 07:39:21.876] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'packaging']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:39:21.957] [!] Audited 1 package in 10ms
+[2025-10-20 07:39:21.968] [2025-10-20 07:39:21.971] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'color-matcher']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:39:22.046] [!] Audited 1 package in 18ms
+[2025-10-20 07:39:22.065] [2025-10-20 07:39:22.069] 
+## ComfyUI-Manager: EXECUTE => ['/usr/bin/python3', '-m', 'uv', 'pip', 
+'install', 'accelerate']
+[!] Using Python 3.11.0rc1 environment at: /usr
+[2025-10-20 07:39:22.147] [!] Audited 1 package in 17ms
+[2025-10-20 07:39:22.165] [2025-10-20 07:39:22.253] Installation was successful.
+
+[ComfyUI-Manager] Queued works are completed.
+{'install': 4}
+[2025-10-20 07:39:22.256] 
+After restarting ComfyUI, please refresh the browser.

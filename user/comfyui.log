@@ -1,0 +1,76 @@
+## ComfyUI-Manager: installing dependencies done.
+[2025-10-21 05:38:02.176] ** ComfyUI startup time: 2025-10-21 05:38:02.176
+[2025-10-21 05:38:02.178] ** Platform: Linux
+[2025-10-21 05:38:02.179] ** Python version: 3.11.0rc1 (main, Aug 12 2022, 10:02:14) [GCC 11.2.0]
+[2025-10-21 05:38:02.180] ** Python executable: /usr/bin/python3
+[2025-10-21 05:38:02.181] ** ComfyUI Path: /opt/ComfyUI
+[2025-10-21 05:38:02.182] ** ComfyUI Base Folder Path: /opt/ComfyUI
+[2025-10-21 05:38:02.183] ** User directory: /opt/ComfyUI/user
+[2025-10-21 05:38:02.184] ** ComfyUI-Manager config path: /opt/ComfyUI/user/default/ComfyUI-Manager/config.ini
+[2025-10-21 05:38:02.185] ** Log path: /opt/ComfyUI/user/comfyui.log
+
+Prestartup times for custom nodes:
+[2025-10-21 05:38:03.000]    0.0 seconds: /opt/ComfyUI/custom_nodes/comfyui-easy-use
+[2025-10-21 05:38:03.000]    2.5 seconds: /opt/ComfyUI/custom_nodes/ComfyUI-Manager
+[2025-10-21 05:38:03.000] 
+[2025-10-21 05:38:03.499] /usr/local/lib/python3.11/dist-packages/torch/cuda/__init__.py:64: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+[2025-10-21 05:38:04.330] Checkpoint files will always be loaded safely.
+[2025-10-21 05:38:04.669] Total VRAM 16384 MB, total RAM 15692 MB
+[2025-10-21 05:38:04.669] pytorch version: 2.10.0.dev20251018+cu128
+[2025-10-21 05:38:04.671] Set vram state to: NORMAL_VRAM
+[2025-10-21 05:38:04.672] Device: cuda:0 NVIDIA GeForce RTX 3080 Laptop GPU : cudaMallocAsync
+[2025-10-21 05:38:04.733] working around nvidia conv3d memory bug.
+[2025-10-21 05:38:06.294] Using pytorch attention
+[2025-10-21 05:38:08.276] Python version: 3.11.0rc1 (main, Aug 12 2022, 10:02:14) [GCC 11.2.0]
+[2025-10-21 05:38:08.277] ComfyUI version: 0.3.65
+[2025-10-21 05:38:08.281] ComfyUI frontend version: 1.28.7
+[2025-10-21 05:38:08.282] [Prompt Server] web root: /usr/local/lib/python3.11/dist-packages/comfyui_frontend_package/static
+[2025-10-21 05:38:08.389] /usr/local/lib/python3.11/dist-packages/pydantic/_internal/_fields.py:151: UserWarning: Field "model_url" has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+[2025-10-21 05:38:09.233] Traceback (most recent call last):
+  File "/opt/ComfyUI/nodes.py", line 2131, in load_custom_node
+    module_spec.loader.exec_module(module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/ComfyUI/comfy_api_nodes/canary.py", line 5, in <module>
+    raise Exception("INSTALL NEW VERSION OF PYAV TO USE API NODES.")
+Exception: INSTALL NEW VERSION OF PYAV TO USE API NODES.
+
+[2025-10-21 05:38:09.233] Cannot import /opt/ComfyUI/comfy_api_nodes/canary.py module for custom nodes: INSTALL NEW VERSION OF PYAV TO USE API NODES.
+[2025-10-21 05:38:09.268] Failed to find comfy root automatically, please copy the folder /opt/ComfyUI/custom_nodes/ComfyLiterals/web manually in the web/extensions folder of ComfyUI
+[2025-10-21 05:38:09.725] [Crystools [0;32mINFO[0m] Crystools version: 1.27.3
+[2025-10-21 05:38:09.893] [Crystools [0;32mINFO[0m] Platform release: 6.6.87.2-microsoft-standard-WSL2
+[2025-10-21 05:38:09.894] [Crystools [0;32mINFO[0m] JETSON: Not detected.
+[2025-10-21 05:38:09.905] [Crystools [0;32mINFO[0m] CPU: AMD Ryzen 9 5900HX with Radeon Graphics - Arch: x86_64 - OS: Linux 6.6.87.2-microsoft-standard-WSL2
+[2025-10-21 05:38:09.906] [Crystools [0;32mINFO[0m] pynvml (NVIDIA) initialized.
+[2025-10-21 05:38:09.906] [Crystools [0;32mINFO[0m] GPU/s:
+[2025-10-21 05:38:09.906] [Crystools [0;32mINFO[0m] 0) NVIDIA GeForce RTX 3080 Laptop GPU
+[2025-10-21 05:38:09.907] [Crystools [0;32mINFO[0m] NVIDIA Driver: 566.14
+[2025-10-21 05:38:14.105] [34m[ComfyUI-Easy-Use] server: [0mv1.3.4 [92mLoaded[0m
+[2025-10-21 05:38:14.106] [34m[ComfyUI-Easy-Use] web root: [0m/opt/ComfyUI/custom_nodes/comfyui-easy-use/web_version/v2 [92mLoaded[0m
+[2025-10-21 05:38:14.495] ComfyUI-GGUF: Allowing full torch compile
+[2025-10-21 05:38:14.539] Traceback (most recent call last):
+  File "/opt/ComfyUI/nodes.py", line 2131, in load_custom_node
+    module_spec.loader.exec_module(module)
+  File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/ComfyUI/custom_nodes/ComfyUI-GGUF-FantasyTalking/__init__.py", line 7, in <module>
+    from .nodes import NODE_CLASS_MAPPINGS
+  File "/opt/ComfyUI/custom_nodes/ComfyUI-GGUF-FantasyTalking/nodes.py", line 669
+    Prompt executed in 88.52 seconds"""
+                                       ^
+SyntaxError: (unicode error) 'unicodeescape' codec can't decode bytes in position 149-150: truncated \UXXXXXXXX escape
+
+[2025-10-21 05:38:14.539] Cannot import /opt/ComfyUI/custom_nodes/ComfyUI-GGUF-FantasyTalking module for custom nodes: (unicode error) 'unicodeescape' codec can't decode bytes in position 149-150: truncated \UXXXXXXXX escape (nodes.py, line 669)
+[2025-10-21 05:38:14.854] ### Loading: ComfyUI-Manager (V3.37)
+[2025-10-21 05:38:14.858] [ComfyUI-Manager] network_mode: public
+[2025-10-21 05:38:14.905] ### ComfyUI Version: v0.3.65-25-gb5c59b76 | Released on '2025-10-19'
+[2025-10-21 05:38:15.431] [ComfyUI-Manager] default cache updated: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/model-list.json
+[2025-10-21 05:38:15.512] generated new fontManager
+[2025-10-21 05:38:15.582] [ComfyUI-Manager] default cache updated: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/github-stats.json
+[2025-10-21 05:38:15.610] [ComfyUI-Manager] default cache updated: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/alter-list.json
+[2025-10-21 05:38:15.772] [ComfyUI-Manager] default cache updated: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/extension-node-map.json
+[2025-10-21 05:38:16.017] [ComfyUI-Manager] default cache updated: https://raw.githubusercontent.com/ltdrdata/ComfyUI-Manager/main/custom-node-list.json

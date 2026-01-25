@@ -1,75 +1,47 @@
 #!/bin/bash
 set -e
 
-# Navigate to the ComfyUI directory
-cd /opt/ComfyUI
+echo "🚀 Starting ComfyUI Worker..."
 
-# --- ComfyUI-Manager Auto-Installer ---
-MANAGER_DIR="/opt/ComfyUI/custom_nodes/ComfyUI-Manager"
-# --- NEW: Define Cache File Path ---
-MANAGER_USER_DIR="/opt/ComfyUI/user/default/ComfyUI-Manager"
-CACHE_FILE="$MANAGER_USER_DIR/cache.json" # Adjust if the cache file name is different
+# ---------------------------------------------------------------------------
+# [OPTIMIZATION] NETWORK VOLUME AUTO-LINKER
+# ---------------------------------------------------------------------------
 
-# --- NEW: Clear Manager Cache ---
-echo "Attempting to remove manager cache file: $CACHE_FILE"
-rm -f "$CACHE_FILE"
+# Check if the RunPod Volume is mounted
+if [ -d "/runpod-volume/models" ]; then
+    echo "🔗 Network Volume Detected. Switching to 'Hub & Spoke' mode..."
 
-if [ ! -d "$MANAGER_DIR" ]; then
-    echo "ComfyUI-Manager not found. Cloning..."
-    cd custom_nodes
-    git clone https://github.com/ltdrdata/ComfyUI-Manager.git
-    cd ComfyUI-Manager
-    if [ -f "requirements.txt" ]; then
-        pip3 install -r requirements.txt
-    fi
-    cd /opt/ComfyUI
+    # 1. LINK MODELS (The 90GB Weights)
+    # We delete the empty internal folder and replace it with a link to your Volume
+    rm -rf /opt/ComfyUI/models
+    ln -s /runpod-volume/models /opt/ComfyUI/models
+    echo "   ✅ Models linked."
+
+    # 2. LINK CUSTOM NODES (The Code)
+    # We delete the baked nodes folder and link to your 'Master Copy' on the volume
+    rm -rf /opt/ComfyUI/custom_nodes
+    ln -s /runpod-volume/custom_nodes_storage /opt/ComfyUI/custom_nodes
+    echo "   ✅ Custom Nodes linked."
+
+    # 3. LOAD FROZEN LIBRARIES (The Dependencies)
+    # Adds your volume's library folder to Python's search path
+    export PYTHONPATH="/runpod-volume/custom_nodes_storage/libs:$PYTHONPATH"
+    echo "   ✅ Frozen Libraries loaded."
+
 else
-    echo "ComfyUI-Manager found. Checking for updates..."
-    cd "$MANAGER_DIR"
-    git pull
-    if [ -f "requirements.txt" ]; then
-        pip3 install -r requirements.txt
-    fi
-    cd /opt/ComfyUI
+    echo "⚠️  WARNING: Network Volume not found at /runpod-volume."
+    echo "    If you are running locally, ensure you mounted your local drives."
+    echo "    If on RunPod, check your Endpoint configuration."
 fi
 
-# --- Auto-install requirements for ALL custom nodes ---
-echo "Checking for requirements in custom_nodes..."
-cd custom_nodes
-for dir in */; do
-    if [ -d "$dir" ] && [ "$dir" != "ComfyUI-Manager/" ]; then
-        if [ -f "${dir}requirements.txt" ]; then
-            echo "Found requirements.txt in $dir. Installing..."
-            pip3 install -r "${dir}requirements.txt"
-        fi
-        if [ -f "${dir}install.py" ]; then
-            echo "Found install.py in $dir. Executing..."
-            python3 "${dir}install.py"
-        fi
-    fi
-done
+# ---------------------------------------------------------------------------
+# [STARTUP] LAUNCH COMFIUI
+# ---------------------------------------------------------------------------
+
+# Navigate to app directory
 cd /opt/ComfyUI
 
-# --- Auto-fix Manager Security ---
-mkdir -p "$MANAGER_USER_DIR" # Ensure user dir exists
-CONFIG_FILE="$MANAGER_USER_DIR/config.ini"
-echo "Checking for ComfyUI-Manager config at $CONFIG_FILE"
-# (Security fixing logic remains the same)
-if [ ! -f "$CONFIG_FILE" ]; then
-    echo "Config file not found. Creating and setting security_level = weak"
-    echo -e "[ComfyUI-Manager]\nsecurity_level = weak" > "$CONFIG_FILE"
-else
-    if ! grep -q "security_level" "$CONFIG_FILE"; then
-        echo "security_level not found in config. Adding..."
-        echo -e "\n[ComfyUI-Manager]\nsecurity_level = weak" >> "$CONFIG_FILE"
-    elif ! grep -q "security_level = weak" "$CONFIG_FILE"; then
-        echo "security_level is not 'weak'. Forcing..."
-        sed -i 's/security_level = .*/security_level = weak/g' "$CONFIG_FILE"
-    else
-        echo "security_level is already set to weak."
-    fi
-fi
-
-# --- Start ComfyUI ---
-echo "Starting ComfyUI with arguments: $@"
-python3 main.py "$@"
+# Run ComfyUI
+# We use 'exec' so ComfyUI becomes the main process (better for signal handling)
+echo "🎬 Executing Main Process..."
+exec python3 main.py "$@"

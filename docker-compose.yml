@@ -2,20 +2,37 @@ version: '3.9'
 services:
   comfyui:
     build: .
-    # I gave the image a new name to avoid conflicts
     image: comfyui-rtx5090-py311:latest
     container_name: comfyui
     ports:
       - "8188:8188"
-    volumes:
-      # These folders on your PC are mapped into the container
-      - ./models:/opt/ComfyUI/models
-      - ./custom_nodes:/opt/ComfyUI/custom_nodes
-      - ./output:/opt/ComFyUI/output
-      - ./input:/opt/ComfyUI/input
-      - ./user:/opt/ComfyUI/user
+    
+    # -----------------------------------------------------
+    # [CRITICAL] ENVIRONMENT VARIABLES (The Kill Switch)
+    # -----------------------------------------------------
+    environment:
+      # 1. Force Offline Mode (Prevents accidental 90GB downloads)
+      - HF_HUB_OFFLINE=1
+      - TRANSFORMERS_OFFLINE=1
+      
+      # 2. Redirect Caches to Volume (Saves bandwidth if something MUST run)
+      - HF_HOME=/runpod-volume/huggingface_cache
+      - TORCH_HOME=/runpod-volume/torch_cache
+      
+      # 3. Python Settings
+      - PYTHONUNBUFFERED=1
+      - PIP_NO_CACHE_DIR=1
+      - PYTHONPATH=/runpod-volume/custom_nodes_storage/libs
 
-    # This gives the container access to your RTX 5090
+    # -----------------------------------------------------
+    # [LOCAL TESTING] VOLUME MAPPING
+    # -----------------------------------------------------
+    volumes:
+      # This mimics the RunPod Serverless mount structure for local testing.
+      # Ensure you have a 'runpod-volume' folder on your PC if you test this locally.
+      # - ./runpod-volume:/runpod-volume
+     - ./runpod-volume/custom_nodes:/opt/ComfyUI/custom_nodes
+
     deploy:
       resources:
         reservations:
